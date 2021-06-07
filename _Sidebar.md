@@ -1,17 +1,16 @@
 # AiPlanningBasic wiki
 ## **Swi-Prolog Guide**
-1. Swi-Prolog 설치 방법
-2. FACT와 RULE
-3. Swi-Prolog 실행 방법
-4. Swi-Prolog 변수 사용
+1. How to install Swi-Prolog
+2. FACT and RULE
+3. How to run Swi-Prolog
+4. Swi-Prolog Variable
 
 ## **Swi-Prolog Example**
-1. 
-2.
-3.
-4.
-5.
+1. FACT
+2. FACT and RULE
+3. Variable
+4. Conditional statement 1
+5. Conditional statement 2
 
-***
 ## **PDDL Example**
 puzzle
