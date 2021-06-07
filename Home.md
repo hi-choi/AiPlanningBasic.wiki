@@ -14,19 +14,32 @@
 ***
 # **Swi-Prolog Example**
 ## 1. FACT
+* Please refer to the [link](Swi-Prolog1) for details.
 
 ## 2. FACT and RULE
+* Please refer to the [link](Swi-Prolog2) for details.
 
 ## 3. Variable
+* Please refer to the [link](Swi-Prolog3) for details.
 
 ## 4. Conditional Statement 1
+* Please refer to the [link](Swi-Prolog4) for details.
 
 ## 5. Conditional Statement 2
+* Please refer to the [link](Swi-Prolog5) for details.
 
 ***
 # **PDDL Example**
-## puzzle
+## 1. Component
+* domain pddl file
+문제 해결 시 지켜야할 규칙과 조건 설정
+* problem pddl file
+초기 상태, 목표 상태 지정
+* solver
+문제 해결 방법을 정의
+
+## 2. puzzle
 * Please refer to the [link](PDDL-puzzle) for details.
 
-## wumpus
+## 3. wumpus
 * Please refer to the [link](PDDL-wumpus) for details.
