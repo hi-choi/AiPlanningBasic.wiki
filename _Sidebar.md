@@ -13,5 +13,6 @@
 5. Conditional statement 2
 
 ## **PDDL Example**
-1. puzzle
-2. wumpus
+1. component
+2. puzzle
+3. wumpus
