@@ -13,16 +13,17 @@
 
 ***
 # **Swi-Prolog Example**
-## 1. 
+## 1. FACT
 
-## 2.
+## 2. FACT and RULE
 
-## 3.
+## 3. Variable
 
-## 4.
+## 4. Conditional Statement 1
 
-## 5.
+## 5. Conditional Statement 2
 
 ***
 # **PDDL Example**
 ## puzzle
+* Please refer to the [link](PDDL-puzzle) for details.
