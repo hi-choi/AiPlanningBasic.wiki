@@ -27,3 +27,6 @@
 # **PDDL Example**
 ## puzzle
 * Please refer to the [link](PDDL-puzzle) for details.
+
+## wumpus
+* Please refer to the [link](PDDL-wumpus) for details.
