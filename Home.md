@@ -12,7 +12,7 @@
 * Please refer to the [link](https://pururing-log.tistory.com/59?category=1159077) for details.
 
 ***
-# ** Swi-Prolog Example**
+# **Swi-Prolog Example**
 ## 1. 
 
 ## 2.
