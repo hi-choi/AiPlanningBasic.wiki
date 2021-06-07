@@ -31,11 +31,11 @@
 ***
 # **PDDL Example**
 ## 1. Component
-* domain pddl file
+* domain pddl file<br>
 문제 해결 시 지켜야할 규칙과 조건 설정
-* problem pddl file
+* problem pddl file<br>
 초기 상태, 목표 상태 지정
-* solver
+* solver<br>
 문제 해결 방법을 정의
 
 ## 2. puzzle
