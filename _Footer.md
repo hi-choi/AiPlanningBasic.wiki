@@ -1,1 +1,1 @@
-Welcome to the AiPlanningBasic wiki! It covers assembly language.
+Welcome to the AiPlanningBasic wiki!
